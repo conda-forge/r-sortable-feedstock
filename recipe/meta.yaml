@@ -3,7 +3,7 @@
 
 package:
   name: r-sortable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9e2ed1eaea9f43c54cd15d7fcdc413e13d2e1758fe52de5a10f1f39a3a8b9006
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
